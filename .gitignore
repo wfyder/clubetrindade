@@ -1,0 +1,6 @@
+# Local backups and tooling, not part of the site
+.claude/
+index-original-backup.html
+index-com-montanha-backup.html
+hero-montanha.webp
+desktop.ini

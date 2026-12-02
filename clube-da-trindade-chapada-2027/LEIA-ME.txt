@@ -1,0 +1,43 @@
+PÁGINA DE VENDAS · CLUBE DA TRINDADE · CHAPADA DIAMANTINA 2027
+Guia rápido para o TI
+
+O QUE TEM NA PASTA
+- index.html: a página inteira (HTML e CSS no próprio arquivo, sem framework e sem build).
+- img/: as 21 imagens usadas na página, já com nomes legíveis.
+
+Pra publicar, basta subir a pasta inteira em qualquer hospedagem (Hostinger, Netlify, Vercel, servidor próprio) mantendo o index.html e a pasta img/ juntos. A página já funciona no celular.
+
+FONTES
+Vêm do Google Fonts (Cormorant Garamond, Newsreader, DM Sans e Pinyon Script). O link já está no <head>.
+
+O QUE FALTA PREENCHER (procure no index.html)
+1. [Ponto de saída a confirmar.]  -> local de saída da van em Salvador.
+2. [Regra de transferência e cancelamento a confirmar.]  -> resposta da pergunta "E se eu não puder ir?" no FAQ.
+3. CNPJ [xx]  -> CNPJ no rodapé.
+4. Link "Política de privacidade" no rodapé está com href="#". Trocar pelo link real.
+5. og:image está como img/hero-chapada.jpg. Para a prévia aparecer certinho no WhatsApp e no Instagram, trocar pelo endereço completo depois de publicar (ex.: https://seudominio.com.br/img/hero-chapada.jpg).
+
+VAGAS (fácil de atualizar)
+No final do index.html tem um bloco chamado CONFIG:
+  vagasTotal: 50  -> número que aparece em "Restam 50 vagas" (topo e final da página).
+  vagasPorQuarto: { suite, casa, individual, compartilhado }
+    null = mostra "Vagas limitadas"
+    0    = mostra "Esgotado"
+    número = mostra "Restam X vagas" (ou "Resta 1 vaga")
+É só mudar os números e salvar. Não precisa mexer no resto.
+
+PREÇOS
+Estão escritos direto no HTML (seção Pacotes):
+  Suíte Exclusiva     R$ 10.000  ou 10x de R$ 1.100
+  Casa Premium        R$ 8.500   ou 10x de R$ 935
+  Chalé individual    R$ 6.200   ou 10x de R$ 682  (parcela calculada com 10% de juros, confirmar com o comercial)
+  Chalé compartilhado R$ 5.500   ou 10x de R$ 605
+
+WHATSAPP
+Todos os botões levam para o WhatsApp (71) 99910-5910 com uma mensagem pronta diferente para cada botão (geral, cada quarto e o café na VAZK). Assim o comercial sabe de onde a pessoa veio.
+
+PIXEL DA META
+Tem um comentário no <head> marcando onde colar o código do Pixel. Quando o Pixel estiver instalado, todo clique num botão de WhatsApp já dispara o evento Contact automaticamente (o script está no final do arquivo). Recomendado também configurar a API de Conversões.
+
+FAQ
+Abre e fecha sem JavaScript (usa <details>). Para editar perguntas e respostas, é só mudar o texto.
